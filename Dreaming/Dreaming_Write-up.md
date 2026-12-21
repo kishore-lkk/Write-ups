@@ -7,7 +7,7 @@ as usual we started with nmap scan of our target and found 2 open ports,
 > 22, 80
 > 
 
-we opened the HTTP website in browser and got default page, so we did directory enumeration
+As port 80(HTTP port) is open, we opened website in browser and got default page, so we did directory enumeration
 
 ```bash
 feroxbuster -u <url> -w <wordlist> --scan-dir-listing
